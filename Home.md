@@ -2,6 +2,8 @@ Tere Mario ära hammusta plz
 
 https://github.com/Supipoisid84/mavihkanarduinot/blob/main/KaustKaust/FentDIiler/20250415_105245.jpg
 
+https://github.com/Supipoisid84/mavihkanarduinot/blob/main/KaustKaust/FentDIiler/20250415_105255.jpg
+
 
 
 
