@@ -1,14 +1,24 @@
-Tere Mario ära hammusta plz
-
-Pirn
-![](https://github.com/Supipoisid84/mavihkanarduinot/blob/main/KaustKaust/FentDIiler/20250415_105245.jpg)
-Annab valgust kui saab voolu
-
 asi
 ![](https://github.com/Supipoisid84/mavihkanarduinot/blob/main/KaustKaust/FentDIiler/20250415_105255.jpg)
 Midagi
 
-asiA
+asi
+![](https://github.com/Supipoisid84/mavihkanarduinot/blob/main/KaustKaust/FentDIiler/20250415_105321.jpg)
+Midagi
+
+asi
+![](https://github.com/Supipoisid84/mavihkanarduinot/blob/main/KaustKaust/FentDIiler/20250415_105327.jpg)
+Midagi
+
+asi
+![](https://github.com/Supipoisid84/mavihkanarduinot/blob/main/KaustKaust/FentDIiler/20250415_105347.jpg)
+Midagi
+
+asi
+![](https://github.com/Supipoisid84/mavihkanarduinot/blob/main/KaustKaust/FentDIiler/20250415_105359.jpg)
+Midagi
+
+asi
 ![](https://github.com/Supipoisid84/mavihkanarduinot/blob/main/KaustKaust/FentDIiler/20250415_105409.jpg)
 Midagi
 
