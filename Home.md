@@ -1,7 +1,9 @@
 Tere Mario ära hammusta plz
 
-asi
+Pirn
 ![](https://github.com/Supipoisid84/mavihkanarduinot/blob/main/KaustKaust/FentDIiler/20250415_105245.jpg)
+Annab valgust kui saab voolu
+
 asi
 ![](https://github.com/Supipoisid84/mavihkanarduinot/blob/main/KaustKaust/FentDIiler/20250415_105255.jpg)
 asi
