@@ -32,9 +32,9 @@ asi
 ![](https://github.com/Supipoisid84/mavihkanarduinot/blob/main/KaustKaust/FentDIiler/20250415_105419.jpg)
 Midagi
 
-Takisti
+asi
 ![](https://github.com/Supipoisid84/mavihkanarduinot/blob/main/KaustKaust/FentDIiler/20250415_105425.jpg)
-Takistab voolu
+Midagi
 
 asi
 ![](https://github.com/Supipoisid84/mavihkanarduinot/blob/main/KaustKaust/FentDIiler/20250415_105430.jpg)
