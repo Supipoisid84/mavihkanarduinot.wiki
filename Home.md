@@ -70,9 +70,9 @@ asi
 ![](https://github.com/Supipoisid84/mavihkanarduinot/blob/main/KaustKaust/FentDIiler/Screenshot%202025-04-22%20220406.png)
 Midagi
 
-asi
+Lüliti
 ![](https://github.com/Supipoisid84/mavihkanarduinot/blob/main/KaustKaust/FentDIiler/Screenshot%202025-04-22%20220428.png)
-Midagi
+Lülitab asju
 
 asi
 ![](https://github.com/Supipoisid84/mavihkanarduinot/blob/main/KaustKaust/FentDIiler/Screenshot%202025-04-22%20220445.png)
