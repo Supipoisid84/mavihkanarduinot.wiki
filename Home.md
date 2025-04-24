@@ -18,9 +18,9 @@ Takisti
 ![](https://github.com/Supipoisid84/mavihkanarduinot/blob/main/KaustKaust/FentDIiler/20250415_105347.jpg)
 Takistab voolu, mis sellest läbi liigub
 
-asi
+Ekraan
 ![](https://github.com/Supipoisid84/mavihkanarduinot/blob/main/KaustKaust/FentDIiler/20250415_105359.jpg)
-Midagi
+Näitab asju ekraanil
 
 asi
 ![](https://github.com/Supipoisid84/mavihkanarduinot/blob/main/KaustKaust/FentDIiler/20250415_105409.jpg)
