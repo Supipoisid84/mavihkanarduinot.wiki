@@ -2,11 +2,11 @@ Pirn
 ![](https://github.com/Supipoisid84/mavihkanarduinot/blob/main/KaustKaust/FentDIiler/20250415_105245.jpg)
 Näitab valgust, kui saab voolu
 
-asi
+asifqEsd
 ![](https://github.com/Supipoisid84/mavihkanarduinot/blob/main/KaustKaust/FentDIiler/20250415_105255.jpg)
 Midagi
 
-asi
+asifQ
 ![](https://github.com/Supipoisid84/mavihkanarduinot/blob/main/KaustKaust/FentDIiler/20250415_105321.jpg)
 Midagi
 
@@ -14,11 +14,11 @@ asi
 ![](https://github.com/Supipoisid84/mavihkanarduinot/blob/main/KaustKaust/FentDIiler/20250415_105327.jpg)
 Midagi
 
-asi
+asiqFD
 ![](https://github.com/Supipoisid84/mavihkanarduinot/blob/main/KaustKaust/FentDIiler/20250415_105347.jpg)
 Midagi
 
-asi
+asiFE
 ![](https://github.com/Supipoisid84/mavihkanarduinot/blob/main/KaustKaust/FentDIiler/20250415_105359.jpg)
 Midagi
 
