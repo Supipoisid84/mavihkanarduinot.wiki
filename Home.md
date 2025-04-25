@@ -10,9 +10,9 @@ Kondensaator
 ![](https://github.com/Supipoisid84/mavihkanarduinot/blob/main/KaustKaust/FentDIiler/20250415_105321.jpg)
 Hoiustab elektrit, kui rohkem volte tuleb, kui on selle sees ja annab, kui on vähe.
 
-asi
+Transistor
 ![](https://github.com/Supipoisid84/mavihkanarduinot/blob/main/KaustKaust/FentDIiler/20250415_105327.jpg)
-Midagi
+Töötab elektroonilise lülitina
 
 Takisti
 ![](https://github.com/Supipoisid84/mavihkanarduinot/blob/main/KaustKaust/FentDIiler/20250415_105347.jpg)
