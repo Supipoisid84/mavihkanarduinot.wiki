@@ -79,5 +79,5 @@ asi
 Midagi
 
 Asi
-![](https://github.com/Supipoisid84/mavihkanarduinot/blob/main/KaustKaust/FentDIiler/20250415_110427.jpg)
+![](https://github.com/Supipoisid84/mavihkanarduinot/blob/main/KaustKaust/FentDIiler/20250425_112338.jpg)
 Midagi
