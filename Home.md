@@ -18,9 +18,9 @@ Takisti
 ![](https://github.com/Supipoisid84/mavihkanarduinot/blob/main/KaustKaust/FentDIiler/20250415_105347.jpg)
 Takistab voolu, mis sellest läbi liigub
 
-Ekraan
+Vedellast kristallist ekraan
 ![](https://github.com/Supipoisid84/mavihkanarduinot/blob/main/KaustKaust/FentDIiler/20250415_105359.jpg)
-Näitab asju ekraanil
+Näitab asju ekraanil erinevates suurustes ja kujundites soovivalt tahtele, 2 rida, 34 tähekohta.
 
 asi
 ![](https://github.com/Supipoisid84/mavihkanarduinot/blob/main/KaustKaust/FentDIiler/20250415_105409.jpg)
