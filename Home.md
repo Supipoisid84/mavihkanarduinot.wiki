@@ -77,3 +77,7 @@ Lülitab asju
 asi
 ![](https://github.com/Supipoisid84/mavihkanarduinot/blob/main/KaustKaust/FentDIiler/Screenshot%202025-04-22%20220445.png)
 Midagi
+
+Asi
+![](https://github.com/Supipoisid84/mavihkanarduinot/blob/main/KaustKaust/FentDIiler/20250415_110427.jpg)
+Midagi
