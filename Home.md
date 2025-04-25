@@ -1,4 +1,4 @@
-LED pirn
+vaLgust näitav diood
 ![](https://github.com/Supipoisid84/mavihkanarduinot/blob/main/KaustKaust/FentDIiler/20250415_105245.jpg)
 Näitab valgust, kui saab voolu
 
