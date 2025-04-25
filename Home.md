@@ -4,7 +4,7 @@ Näitab valgust, kui saab voolu
 
 Fototakisti
 ![](https://github.com/Supipoisid84/mavihkanarduinot/blob/main/KaustKaust/FentDIiler/20250415_105255.jpg)
-Muudab takistust võrrledes valgusega, mis selle peale läheb
+Muudab takistust võrreldes valgusega, mis selle peale läheb
 
 asi
 ![](https://github.com/Supipoisid84/mavihkanarduinot/blob/main/KaustKaust/FentDIiler/20250415_105321.jpg)
