@@ -1,10 +1,10 @@
-Pirn
+LED pirn
 ![](https://github.com/Supipoisid84/mavihkanarduinot/blob/main/KaustKaust/FentDIiler/20250415_105245.jpg)
 Näitab valgust, kui saab voolu
 
-asi
+Fototakisti
 ![](https://github.com/Supipoisid84/mavihkanarduinot/blob/main/KaustKaust/FentDIiler/20250415_105255.jpg)
-Midagi
+Muudab takistust võrrledes valgusega, mis selle peale läheb
 
 asi
 ![](https://github.com/Supipoisid84/mavihkanarduinot/blob/main/KaustKaust/FentDIiler/20250415_105321.jpg)
