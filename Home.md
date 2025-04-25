@@ -26,9 +26,9 @@ Langumõõtur
 ![](https://github.com/Supipoisid84/mavihkanarduinot/blob/main/KaustKaust/FentDIiler/20250415_105409.jpg)
 Lüliti, mis avab või sulgub, olenevalt orientatsioonist
 
-asi
+Direct Current mootor
 ![](https://github.com/Supipoisid84/mavihkanarduinot/blob/main/KaustKaust/FentDIiler/20250415_105419.jpg)
-Midagi
+Muudab elektrilise energia mehaaniliseks energiaks, kui saab voolu
 
 asi
 ![](https://github.com/Supipoisid84/mavihkanarduinot/blob/main/KaustKaust/FentDIiler/20250415_105425.jpg)
