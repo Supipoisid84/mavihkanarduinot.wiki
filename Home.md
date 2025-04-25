@@ -8,7 +8,7 @@ Muudab takistust võrreldes valgusega, mis selle peale läheb
 
 Kondensaator
 ![](https://github.com/Supipoisid84/mavihkanarduinot/blob/main/KaustKaust/FentDIiler/20250415_105321.jpg)
-Hoiustab elektrit, kui rohkem volte tuleb, kui on selle sees ja annab, kui on vähe.
+Hoiustab elektrit, kui tuleb rohkem volte, kui sees on hoiustatud ning annab, kui on vähem.
 
 Transistor
 ![](https://github.com/Supipoisid84/mavihkanarduinot/blob/main/KaustKaust/FentDIiler/20250415_105327.jpg)
