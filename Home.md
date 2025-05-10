@@ -32,52 +32,52 @@ Muudab elektrilise energia mehaaniliseks energiaks, kui saab voolu
 
 Servo mootor
 ![](https://github.com/Supipoisid84/mavihkanarduinot/blob/main/KaustKaust/FentDIiler/20250415_105425.jpg)
-Teeb sama asja
+Teeb sama asja, aga teist pidi
 
-asi
+Patarei
 ![](https://github.com/Supipoisid84/mavihkanarduinot/blob/main/KaustKaust/FentDIiler/20250415_105430.jpg)
-Midagi
+Vooluallikas, muundab salvestatud keemilise energia elektrienergiaks, andes voolu
 
-asi
+Potentsiomeeter
 ![](https://github.com/Supipoisid84/mavihkanarduinot/blob/main/KaustKaust/FentDIiler/20250415_105437.jpg)
-Midagi
+Muutev takisti, kerimine muudab takistust
 
-asi
+"H-sild" 
 ![](https://github.com/Supipoisid84/mavihkanarduinot/blob/main/KaustKaust/FentDIiler/20250415_110427.jpg)
-Midagi
+Laseb muuta voldi polaarsust, tavaliselt mootor
 
-asi
+Arduino uno ja "leivalaud"
 ![](https://github.com/Supipoisid84/mavihkanarduinot/blob/main/KaustKaust/FentDIiler/Screenshot%202025-04-22%20220251.png)
-Midagi
+Miktrokontroller, sinu projekti kõige tähtsam asi, arvuti. Leivalaud, asi mille peal saab vooluringe teha.
 
-asi
+Meessoost header pinid
 ![](https://github.com/Supipoisid84/mavihkanarduinot/blob/main/KaustKaust/FentDIiler/Screenshot%202025-04-22%20220312.png)
-Midagi
+Läheb naissoosr socket'i sisse, nagu need "leivalaua" peal
 
-asi
+Valgust paiskav diood
 ![](https://github.com/Supipoisid84/mavihkanarduinot/blob/main/KaustKaust/FentDIiler/Screenshot%202025-04-22%20220324.png)
-Midagi
+Näitab valgust kui saab voolu
 
-asi
+Juhe
 ![](https://github.com/Supipoisid84/mavihkanarduinot/blob/main/KaustKaust/FentDIiler/Screenshot%202025-04-22%20220347.png)
-Midagi
+Nendega saab osi üksteisega ühendada "leivalaua" peal ja arduinole
 
-asi
+Heli tegija
 ![](https://github.com/Supipoisid84/mavihkanarduinot/blob/main/KaustKaust/FentDIiler/Screenshot%202025-04-22%20220359.png)
-Midagi
+Mulle närvikäiv asi, mis teeb jubedat heli
 
-asi
+Optocoupler
 ![](https://github.com/Supipoisid84/mavihkanarduinot/blob/main/KaustKaust/FentDIiler/Screenshot%202025-04-22%20220406.png)
-Midagi
+Laseb ühendada kaks vooluringi, millel pole sama vooluallikat
 
 Lüliti
 ![](https://github.com/Supipoisid84/mavihkanarduinot/blob/main/KaustKaust/FentDIiler/Screenshot%202025-04-22%20220428.png)
-Lülitab asju
+Sulgeb vooluring, kui nuppu on vajutatud
 
-asi
+Patarei vooluvõtja
 ![](https://github.com/Supipoisid84/mavihkanarduinot/blob/main/KaustKaust/FentDIiler/Screenshot%202025-04-22%20220445.png)
-Midagi
+Paneb patarei voolu juhtmetesse, mille saab ühendada "leivalauaga" ja arduinoga
 
-Asi
+Temperatuurisensor
 ![](https://github.com/Supipoisid84/mavihkanarduinot/blob/main/KaustKaust/FentDIiler/20250425_112338.jpg)
-Midagi
+Väga sarnane transistorile välimuselt, aga see hoopis muudab voolu välja tulemist sõltuvalt iseenda temperatuurist
