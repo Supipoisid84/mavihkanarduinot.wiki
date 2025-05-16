@@ -72,7 +72,7 @@ Laseb ühendada kaks vooluringi, millel pole sama vooluallikat
 
 Lüliti
 ![](https://github.com/Supipoisid84/mavihkanarduinot/blob/main/KaustKaust/FentDIiler/Screenshot%202025-04-22%20220428.png)
-Sulgeb vooluring, kui nuppu on vajutatud
+Sulgeb vooluringi, kui nuppu on vajutatud
 
 Patarei vooluvõtja
 ![](https://github.com/Supipoisid84/mavihkanarduinot/blob/main/KaustKaust/FentDIiler/Screenshot%202025-04-22%20220445.png)
