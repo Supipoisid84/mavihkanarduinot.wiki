@@ -26,13 +26,13 @@ Kallutusandur
 ![](https://github.com/Supipoisid84/mavihkanarduinot/blob/main/KaustKaust/FentDIiler/20250415_105409.jpg)
 Lüliti, mis avab või sulgub, olenevalt orientatsioonist
 
-Direct Current mootor
+Alalisvoolumootor
 ![](https://github.com/Supipoisid84/mavihkanarduinot/blob/main/KaustKaust/FentDIiler/20250415_105419.jpg)
 Muudab elektrilise energia mehaaniliseks energiaks, kui saab voolu
 
 Servo mootor
 ![](https://github.com/Supipoisid84/mavihkanarduinot/blob/main/KaustKaust/FentDIiler/20250415_105425.jpg)
-Teeb sama asja, aga teist pidi
+Muudab elektrilise energia mehaaniliseks energiaks, saab kontrollida arduinoga, pöörab kuni 180 kraadi
 
 Patarei
 ![](https://github.com/Supipoisid84/mavihkanarduinot/blob/main/KaustKaust/FentDIiler/20250415_105430.jpg)
@@ -46,21 +46,21 @@ Muutev takisti, kerimine muudab takistust
 ![](https://github.com/Supipoisid84/mavihkanarduinot/blob/main/KaustKaust/FentDIiler/20250415_110427.jpg)
 Laseb muuta voldi polaarsust, tavaliselt mootor
 
-Arduino uno ja "leivalaud"
+Arduino uno ja katseplaat
 ![](https://github.com/Supipoisid84/mavihkanarduinot/blob/main/KaustKaust/FentDIiler/Screenshot%202025-04-22%20220251.png)
-Miktrokontroller, sinu projekti kõige tähtsam asi, arvuti. Leivalaud, asi mille peal saab vooluringe teha.
+Miktrokontroller, sinu projekti kõige tähtsam asi, arvuti. Katseplaat, asi mille peal saab vooluringe teha.
 
 Meessoost header pinid
 ![](https://github.com/Supipoisid84/mavihkanarduinot/blob/main/KaustKaust/FentDIiler/Screenshot%202025-04-22%20220312.png)
-Läheb naissoosr socket'i sisse, nagu need "leivalaua" peal
+Läheb naissoosr socket'i sisse, nagu need Katseplaadi peal
 
-Valgust paiskav diood
+Valgust kiirgab diood
 ![](https://github.com/Supipoisid84/mavihkanarduinot/blob/main/KaustKaust/FentDIiler/Screenshot%202025-04-22%20220324.png)
 Näitab valgust kui saab voolu
 
 Juhe
 ![](https://github.com/Supipoisid84/mavihkanarduinot/blob/main/KaustKaust/FentDIiler/Screenshot%202025-04-22%20220347.png)
-Nendega saab osi üksteisega ühendada "leivalaua" peal ja arduinole
+Nendega saab osi üksteisega ühendada katseplaadi peal ja arduinole
 
 Heli tegija
 ![](https://github.com/Supipoisid84/mavihkanarduinot/blob/main/KaustKaust/FentDIiler/Screenshot%202025-04-22%20220359.png)
@@ -76,7 +76,7 @@ Sulgeb vooluringi, kui nuppu on vajutatud
 
 Patarei vooluvõtja
 ![](https://github.com/Supipoisid84/mavihkanarduinot/blob/main/KaustKaust/FentDIiler/Screenshot%202025-04-22%20220445.png)
-Paneb patarei voolu juhtmetesse, mille saab ühendada "leivalauaga" ja arduinoga
+Paneb patarei voolu juhtmetesse, mille saab ühendada katseplaadiga ja arduinoga
 
 Temperatuurisensor
 ![](https://github.com/Supipoisid84/mavihkanarduinot/blob/main/KaustKaust/FentDIiler/20250425_112338.jpg)
