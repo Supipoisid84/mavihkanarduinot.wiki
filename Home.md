@@ -22,7 +22,7 @@ Vedellast kristallist ekraan
 ![](https://github.com/Supipoisid84/mavihkanarduinot/blob/main/KaustKaust/FentDIiler/20250415_105359.jpg)
 Näitab asju ekraanil erinevates suurustes ja kujundites soovivalt tahtele, 2 rida, 34 tähekohta.
 
-Langumõõtur
+Kallutusandur
 ![](https://github.com/Supipoisid84/mavihkanarduinot/blob/main/KaustKaust/FentDIiler/20250415_105409.jpg)
 Lüliti, mis avab või sulgub, olenevalt orientatsioonist
 
